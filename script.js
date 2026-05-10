@@ -4,6 +4,9 @@ const overlay = document.getElementById("overlay");
 const sendBtn = document.getElementById("sendBtn");
 const promptInput = document.getElementById("prompt");
 const chatBox = document.getElementById("chatBox");
+
+// WARNING: Do not store real API keys in client-side files for public repos.
+// Use a backend proxy, environment variable, or secret manager instead.
 const API_KEY = "";
 
 menuToggle.addEventListener("click", () => {
