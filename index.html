@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeMentor AI</title>
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="menu-toggle" id="menuToggle">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+  <main>
+    <aside class="sidebar" id="sidebar">
+      <div class="top">
+        <div class="logo-section">
+          <img src="1.png" alt="logo" class="logo-img">
+          <div class="logo-text">
+            <h1>CodeMentor AI</h1>
+            <p>Your Adaptive Coding Mentor</p>
+          </div>
+        </div>
+        <button class="new-chat">
+          <i class="fa-solid fa-plus"></i>
+          <span>New Chat</span>
+        </button>
+      </div>
+      <div class="nav-section">
+        <h3>Navigation</h3>
+        <ul>
+          <li class="active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-clock"></i>
+            <span>History</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-bookmark"></i>
+            <span>Saved Chats</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-note-sticky"></i>
+            <span>Notes</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-code"></i>
+            <span>Code Snippets</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-circle-check"></i>
+            <span>Challenges</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-road"></i>
+            <span>Roadmaps</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-message"></i>
+            <span>Flashcards</span>
+          </li>
+        </ul>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+    <section class="mid-bar">
+      <div class="greet">
+        <h1>Hey <span>Sanny!👋</span></h1>
+        <p>I adapt to you. You learn better.</p>
+      </div>
+      <div class="nav-bar">
+        <p><i class="fa-brands fa-rocketchat"></i>Chats</p>
+        <p><i class="fa-solid fa-circle-info"></i>Explain</p>
+        <p><i class="fa-solid fa-spider"></i>Debug</p>
+        <p><i class="fa-solid fa-laptop-code"></i>Generate</p>
+        <p><i class="fa-solid fa-code-branch"></i>Roadmap</p>
+        <p><i class="fa-solid fa-bullseye"></i>Practice</p>
+      </div>
+      <div class="chat-sec">
+        <div class="chat-box" id="chatBox"></div>
+        <footer class="creater">
+          Created with ❤️ by Sanny Sharma
+        </footer>
+        <div class="bottom-bar">
+          <input 
+          type="text"
+          id="prompt"
+            placeholder="Ask anything about coding.....">
+          <i class="fa-solid fa-paper-plane" id="sendBtn"></i>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
